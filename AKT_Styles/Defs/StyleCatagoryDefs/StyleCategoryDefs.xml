@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+
+
+  <StyleCategoryDef>
+    <defName>Hucow</defName>
+    <label>Hucow</label>
+    <iconPath>UI/StyleCategories/Hucow</iconPath>
+    <thingDefStyles>
+	  <li>
+        <thingDef>SculptureSmall</thingDef>
+        <styleDef>Hucow_SculptureSmall</styleDef>
+      </li>	
+      <li>
+        <thingDef>SculptureLarge</thingDef>
+        <styleDef>Hucow_SculptureLarge</styleDef>
+      </li>
+      <li>
+        <thingDef>SculptureGrand</thingDef>
+        <styleDef>Hucow_SculptureGrand</styleDef>
+      </li>
+      <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Hucow_IdeogramA</styleDef>
+      </li>
+	  <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Hucow_IdeogramB</styleDef>
+      </li>
+	  <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Hucow_IdeogramC</styleDef>
+      </li>
+	  <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Hucow_IdeogramD</styleDef>
+      </li>
+	    <li>
+        <thingDef>Column</thingDef>
+        <styleDef>Hucow_Column</styleDef>
+      </li>
+	  
+    </thingDefStyles>
+    
+  </StyleCategoryDef>
+
+	<StyleCategoryDef>
+    <defName>Tentacle</defName>
+    <label>Tentacle</label>
+    <iconPath>UI/StyleCategories/Tentacle</iconPath>
+    <thingDefStyles>
+      <li>
+        <thingDef>SculptureLarge</thingDef>
+        <styleDef>Tentacle_SculptureLarge</styleDef>
+      </li>
+      <li>
+        <thingDef>SculptureGrand</thingDef>
+        <styleDef>Tentacle_SculptureGrand</styleDef>
+      </li>
+      <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Tentacle_IdeogramA</styleDef>
+      </li>
+	  <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Tentacle_IdeogramB</styleDef>
+      </li>
+	  <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Tentacle_IdeogramC</styleDef>
+      </li>
+	  <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Tentacle_IdeogramD</styleDef>
+      </li>
+	    <li>
+        <thingDef>Column</thingDef>
+        <styleDef>Tentacle_Column</styleDef>
+      </li>
+	  
+    </thingDefStyles>
+    
+  </StyleCategoryDef>
+
+	
+
+	<StyleCategoryDef>
+    <defName>Vore</defName>
+    <label>Vore</label>
+	<iconPath>UI/StyleCategories/Vore</iconPath>
+    <thingDefStyles>
+      <li>
+        <thingDef>SculptureLarge</thingDef>
+        <styleDef>Vore_SculptureLarge</styleDef>
+      </li>
+      <li>
+        <thingDef>SculptureGrand</thingDef>
+        <styleDef>Vore_SculptureGrand</styleDef>
+      </li>
+      <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Vore_IdeogramA</styleDef>
+      </li>
+	  <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Vore_IdeogramB</styleDef>
+      </li>
+	  <li>
+        <thingDef>Ideogram</thingDef>
+        <styleDef>Vore_IdeogramC</styleDef>
+      </li>
+	    <li>
+        <thingDef>Column</thingDef>
+        <styleDef>Vore_Column</styleDef>
+      </li>
+	  
+    </thingDefStyles>
+    
+  </StyleCategoryDef>
+
+</Defs>
